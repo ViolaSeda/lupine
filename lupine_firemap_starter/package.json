@@ -1,0 +1,16 @@
+
+{
+  "name": "lupine",
+  "version": "1.0.0",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start"
+  },
+  "dependencies": {
+    "expo": "~50.0.0",
+    "firebase": "^10.5.0",
+    "react": "18.2.0",
+    "react-native": "0.73.0",
+    "@react-native-mapbox-gl/maps": "^10.2.0"
+  }
+}
